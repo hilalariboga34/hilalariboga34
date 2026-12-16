@@ -1,4 +1,4 @@
-![Starlit Gothic library with brass lamps](./enchanted-library-banner.jpg)
+![A software engineering student coding beside her cat and coffee in a library under a crescent moon](./hilal-portfolio-banner.jpg)
 
 <h1 align="center">✧ Hilal Gül Arıboğa ✧</h1>
 <p align="center">Final-year Software Engineering student at Fırat University</p>
