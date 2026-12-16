@@ -2,12 +2,9 @@
 <p align="center"><strong>Backend Development · Applied AI · Cloud &amp; Networking</strong></p>
 <p align="center">Final-year Software Engineering student at Fırat University<br><a href="https://www.linkedin.com/in/hilal-g%C3%BCl-ar%C4%B1bo%C4%9Fa-1a61a2295/">LinkedIn</a></p>
 
-## What I'm building
-
-**Capstone · Podcast and Video Content Platform**  
-I'm building a FastAPI platform that turns Turkish and English recordings into timestamped transcripts, chapters, and draft content for social channels. The transcription pipeline uses faster-whisper. The publishing workflow is designed to require human approval.
 
 ## Selected projects
+
 
 | Project | What to explore |
 | --- | --- |
@@ -16,12 +13,21 @@ I'm building a FastAPI platform that turns Turkish and English recordings into t
 | [FitStyle AI](https://github.com/hilalariboga34/fitstyle-ai) | An AI-powered fashion recommendation app built with FastAPI and React. |
 | [CineProfile 360](https://github.com/hilalariboga34/CineProfile-360) | A movie discovery app built around personal taste profiles and film communities. |
 
+
+## University capstone
+
+I'm building a podcast and video platform for Turkish and English transcription, chapter generation, and draft social content. The project repository is on my separate GitHub account associated with my university email.
+
 ## Tools I use
+
 
 **Backend** · Python, FastAPI, PostgreSQL  
 **Frontend** · TypeScript, Next.js, React  
 **Infrastructure** · Docker, GitHub Actions
 
+
 ## Community leadership
 
+
 I previously led the HSD Fırat chapter. As an HSD regional lead, I support university teams and co-lead open-source educational content for YouTube.
+
