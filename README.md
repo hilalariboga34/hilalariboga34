@@ -1,16 +1,16 @@
-<h1 align="center">Hilal Gül Arıboğa</h1>
+<h1 align="center">✧ Hilal Gül Arıboğa ✧</h1>
 <p align="center">Final-year Software Engineering student at Fırat University</p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Backend%20Engineering-264769?style=flat-square" alt="Backend Engineering">
-  <img src="https://img.shields.io/badge/Applied%20AI-146C61?style=flat-square" alt="Applied AI">
-  <img src="https://img.shields.io/badge/Cloud%20%26%20Networking-69458E?style=flat-square" alt="Cloud &amp; Networking">
+  <img src="https://img.shields.io/badge/Backend%20Engineering-233553?style=flat-square" alt="Backend Engineering">
+  <img src="https://img.shields.io/badge/Applied%20AI-76531D?style=flat-square" alt="Applied AI">
+  <img src="https://img.shields.io/badge/Cloud%20%26%20Networking-66384D?style=flat-square" alt="Cloud &amp; Networking">
 </p>
-<p align="center"><a href="https://www.linkedin.com/in/hilal-g%C3%BCl-ar%C4%B1bo%C4%9Fa-1a61a2295/"><img src="https://img.shields.io/badge/LinkedIn-264769?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a></p>
+<p align="center"><a href="https://www.linkedin.com/in/hilal-g%C3%BCl-ar%C4%B1bo%C4%9Fa-1a61a2295/"><img src="https://img.shields.io/badge/LinkedIn-233553?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a></p>
 
 
 
 
-## Selected projects
+## ✦ Selected projects
 
 
 
@@ -49,7 +49,7 @@
 
 
 
-## University capstone
+## ✦ University capstone
 
 
 
@@ -67,12 +67,12 @@ I'm building a podcast and video platform for Turkish and English transcription,
 
 
 
-## Tools I use
+## ✦ Tools I use
 
 
 
 
 | Area | Technologies |
 | --- | --- |
-| Backend | <img src="https://img.shields.io/badge/Python-264769?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/FastAPI-146C61?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/PostgreSQL-264769?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL"> |
-| Frontend | <img src="https://img.shields.io/badge/TypeScript-264769?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Next.js-69458E?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/React-69458E?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React"> |
+| Backend | <img src="https://img.shields.io/badge/Python-233553?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/FastAPI-76531D?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/PostgreSQL-233553?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL"> |
+| Frontend | <img src="https://img.shields.io/badge/TypeScript-233553?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Next.js-66384D?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/React-66384D?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React"> |
