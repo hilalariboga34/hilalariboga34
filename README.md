@@ -1,3 +1,5 @@
+![Starlit Gothic library with brass lamps](./enchanted-library-banner.jpg)
+
 <h1 align="center">✧ Hilal Gül Arıboğa ✧</h1>
 <p align="center">Final-year Software Engineering student at Fırat University</p>
 <p align="center">
