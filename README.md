@@ -1,23 +1,27 @@
-# Hilal Gül Arıboğa
+<h1 align="center">Hilal Gül Arıboğa</h1>
+<p align="center"><strong>Backend Development · Applied AI · Cloud &amp; Networking</strong></p>
+<p align="center">Final-year Software Engineering student at Fırat University<br><a href="https://www.linkedin.com/in/hilal-g%C3%BCl-ar%C4%B1bo%C4%9Fa-1a61a2295/">LinkedIn</a></p>
 
-**Software Engineering · AI Applications · Backend Development**
-
-I'm a final-year Software Engineering student at Fırat University. I build Python APIs and AI workflows, with a current focus on turning audio and video into editable content. I'm also developing my skills in cloud infrastructure and networking.
-
-## Current work
+## What I'm building
 
 **Capstone · Podcast and Video Content Platform**  
-I'm building a platform for Turkish and English transcription, chapter generation, and repurposing long-form recordings into short clips and social posts. The backend uses FastAPI, and the transcription pipeline uses faster-whisper. The publishing workflow is designed around human approval.
+I'm building a FastAPI platform that turns Turkish and English recordings into timestamped transcripts, chapters, and draft content for social channels. The transcription pipeline uses faster-whisper. The publishing workflow is designed to require human approval.
 
 ## Selected projects
 
-| Project | What it does |
+| Project | What to explore |
 | --- | --- |
-| [RAG Notes & Summaries](https://github.com/hilalariboga34/microsoft-rag-projesi) | Explores retrieval-augmented generation for working with notes and summaries. |
-| [FitStyle AI](https://github.com/hilalariboga34/fitstyle-ai) | Fashion recommendation application built with FastAPI and React. |
+| [HUB AI · Microsoft RAG Project](https://github.com/hilalariboga34/microsoft-rag-projesi) | A RAG assistant with FastAPI, FAISS retrieval, and source cards in an Expo interface. |
+| [Huawei ICT Competition 2026–2027](https://github.com/hilalariboga34/ICT-COMPETITION-2027) | Code and technical documentation for our Innovation Track project. |
+| [FitStyle AI](https://github.com/hilalariboga34/fitstyle-ai) | An AI-powered fashion recommendation app built with FastAPI and React. |
+| [CineProfile 360](https://github.com/hilalariboga34/CineProfile-360) | A movie discovery app built around personal taste profiles and film communities. |
 
-**Tools I work with** · Python, FastAPI, PostgreSQL, Docker, TypeScript, Next.js, GitHub Actions
+## Tools I use
 
-**Community** · Former HSD Fırat chapter president. I now support university teams as an HSD regional lead and help lead open-source educational content for YouTube.
+**Backend** · Python, FastAPI, PostgreSQL  
+**Frontend** · TypeScript, Next.js, React  
+**Infrastructure** · Docker, GitHub Actions
 
-[LinkedIn](https://www.linkedin.com/in/hilal-g%C3%BCl-ar%C4%B1bo%C4%9Fa-1a61a2295/)
+## Community leadership
+
+I previously led the HSD Fırat chapter. As an HSD regional lead, I support university teams and co-lead open-source educational content for YouTube.
