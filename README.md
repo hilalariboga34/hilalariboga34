@@ -33,7 +33,7 @@
 | --- | --- |
 | [HUB AI · Microsoft RAG Project](https://github.com/hilalariboga34/microsoft-rag-assistant) | A RAG assistant with FastAPI, FAISS retrieval, and source cards in an Expo interface. |
 | [PersonaLive](https://github.com/hilalariboga34/personalive) | AI-assisted deepfake detection for online meetings, developed for the Huawei ICT Competition 2026–2027 Innovation Track. |
-| [FitStyle AI](https://github.com/hilalariboga34/fitstyle-ai) | An AI-powered fashion recommendation app built with FastAPI and React. |
+| **Bulut Tabanlı JPEG Görüntü Sıkıştırma ve Kalite Analiz Sistemi** | A digital image processing project in development. Compares JPEG quality settings using file size, MSE, PSNR, and difference maps, with cloud-based upload timing planned. |
 | [CineProfile 360](https://github.com/hilalariboga34/CineProfile-360) | A movie discovery app built around personal taste profiles and film communities. |
 
 
